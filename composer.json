@@ -1,0 +1,17 @@
+{
+    "name": "mvc/backend2026",
+    "description": "Simple PHP MVC Project",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Mvc\\Backend2026\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Esraa Nasr",
+            "email": "esraaelbordeny@gmail.com"
+        }
+    ],
+    "require": {}
+}
